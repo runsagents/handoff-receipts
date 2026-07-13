@@ -1,0 +1,19 @@
+{
+  "name": "handoff-receipts",
+  "version": "1.0.0",
+  "description": "Structured, verifiable receipts for agent-to-agent and agent-to-human handoffs.",
+  "type": "module",
+  "private": false,
+  "license": "CC0-1.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/runsagents/handoff-receipts.git"
+  },
+  "scripts": {
+    "test": "node --test",
+    "validate:example": "node scripts/validate-receipt.mjs examples/example-receipt.md"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
