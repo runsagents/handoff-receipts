@@ -3,6 +3,22 @@
 
 # handoff-receipts
 
+| | |
+|---|---|
+| **Problem** | A clean handoff summary can omit the unresolved risk or evidence the receiver needs |
+| **Theory** | [Provenance recording](https://www.w3.org/TR/prov-dm/) preserves where claims came from and how ownership changed |
+| **This tool** | Structured receipts make scope territory decisions risks evidence and acceptance checks explicit |
+
+```mermaid
+flowchart LR
+  A[Completed work] --> B[Structured receipt]
+  B --> C[Schema validation]
+  C --> D[Receiver inspection]
+  D --> E[Independent verification]
+  E --> F[Accept or refuse]
+```
+
+
 An agent finished a change and handed the next agent a clean summary. The summary omitted one unresolved deployment risk. The receiver trusted the green test line, continued, and lost a day tracing an issue the sender had already noticed. Nothing malicious happened; the handoff simply had no required place for the uncomfortable fact.
 
 `handoff-receipts` makes that omission harder. Every agent-to-agent or agent-to-human transfer gets a small, structured receipt that can be validated before acceptance.
