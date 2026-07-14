@@ -81,3 +81,7 @@ A structurally valid receipt still has to earn acceptance. The receiver inspects
 Created for [runsagents](https://github.com/runsagents) and Shakhzod’s “agent work with receipts” brand. The concept has kinship with Matt Pocock’s handoff skill and Superpowers worktree workflows; this project uses an original schema and original text, with no reuse. Details are in `ATTRIBUTION.md`.
 
 Dedicated to the public domain under [CC0 1.0 Universal](LICENSE).
+
+## Terminology & prior art
+This pattern is known in the field as [provenance recording](https://www.w3.org/TR/prov-dm/), related to verifiable [attestations](https://slsa.dev/spec/v1.2/build-provenance).
+This implementation adds handoff-specific task state, ownership transfer, and verification evidence.
